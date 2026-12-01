@@ -13,7 +13,7 @@ authors = [{ name = "TonyD365" }]
 dependencies = [
     "PySide6-Essentials>=6.12.0",
     "mpv>=1.0.8",
-    "yt-dlp>=2026.10.26",
+    "yt-dlp>=2026.11.23",
     # Used by the optional HD unlock for restricted videos (see youtube/hd_unlock.py).
     "yt-dlp-ejs",
     "bgutil-ytdlp-pot-provider>=2.0.2",
